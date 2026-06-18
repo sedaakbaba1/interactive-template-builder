@@ -1,0 +1,44 @@
+.element-palette {
+    padding: 16px;
+    background-color: #fff;
+
+    &__title {
+        margin-bottom: 16px;
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #666;
+    }
+
+    &__card {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 16px;
+        padding: 16px;
+        border: 1px solid #F1F2F4;
+        border-radius: 12px;
+        background-color: #F8F9FA;
+        cursor: pointer;
+    }
+
+    &__icon {
+        width: 42px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #d4d4d4;
+        border-radius: 8px;
+        background-color: #fff;
+        font-size: 20px;
+        color: #333333;
+    }
+
+    &__label {
+        font-size: 16px;
+        font-weight: 500;
+    }
+}
